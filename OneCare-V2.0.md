@@ -7,5 +7,5 @@ Supported Operating Systems:
 * Windows Vista (Any Edition), 32 Bit Only
 
 Supported Windows Live OneCare Rewritten Versions:
- ✅ Vista: Supported, Use 0.1.3 or newer.
- ❌ XP: Unsupported, not implemented yet, planned.
+` ✅ Vista: Supported, Use 0.1.3 or newer.`
+ `❌ XP: Unsupported, not implemented yet, planned.`
