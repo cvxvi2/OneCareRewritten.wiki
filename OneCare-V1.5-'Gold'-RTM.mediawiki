@@ -7,7 +7,7 @@ Supported Operating Systems:
 * Windows Vista (Any Edition), 32 Bit Only
 
 Supported Windows Live OneCare Rewritten Versions:
- ❌ Vista: Unsupported, not implemented yet, planned.
+ ✅  Vista: OneCare Rewritten V0.1.4
  ❌ XP: Unsupported, not implemented yet, planned.
 
 Key Files/Folder Structure
