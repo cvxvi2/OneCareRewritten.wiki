@@ -4,5 +4,5 @@ Windows Live OneCare Rewritten
 
 Latest Version: 0.1.4
 Compatibility:
-✅ Vista (32/64bit)
+✅ Vista (32/64bit)<Br>
 ⚠️ XP (32bit, 1.5 only)
