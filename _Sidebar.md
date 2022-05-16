@@ -1,8 +1,8 @@
 ![](https://github.com/cvxvi2/OneCareRewritten/blob/master/UnofficialOneCareInstaller/Resources/ocrw64.png?raw=true)
 
-Windows Live OneCare Rewritten
+<b>Windows Live OneCare Rewritten</b>
 
-Latest Version: 0.1.4<br>
+Latest Version: <b>[0.1.4](https://github.com/cvxvi2/OneCareRewritten/releases/tag/V0.1.4)</b><br>
 Compatibility:<br>
 <br>
 Disc Version 1.5:<br>
