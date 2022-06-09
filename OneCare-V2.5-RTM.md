@@ -8,3 +8,6 @@ The last RTM (Release-to-media) of OneCare currently know.
 ## Supported Windows Live OneCare Rewritten Versions 
 ✅ Vista: Supported, Use 0.1.3 or newer.  
 ❌ XP: Unsupported, in-beta testing, planned.
+
+## Disc Information
+Product Code: X13-65690-1
