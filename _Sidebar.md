@@ -2,7 +2,7 @@
 
 <b>Windows Live OneCare Rewritten</b>
 
-Latest Version: <b>[0.1.4](https://github.com/cvxvi2/OneCareRewritten/releases/tag/V0.1.4)</b><br>
+Latest Version: <b>[0.1.4](https://github.com/cvxvi2/OneCareRewritten/releases/tag/V0.1.5)</b><br>
 Compatibility:<br>
 <br>
 Disc Version 1.5:<br>
@@ -11,8 +11,8 @@ Disc Version 1.5:<br>
 <br>
 Disc Version 2.0:<br>
 ✅ Vista (32/64Bit)<br>
-❌ XP<br>
+✅ XP (32 Bit)<br>
 <br>
 Disc Version 2.5:<br>
 ✅ Vista (32/64Bit)<br>
-❌ XP<br>
+✅ XP (32 Bit)<br>
