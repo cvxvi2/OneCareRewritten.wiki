@@ -7,4 +7,4 @@ The second RTM disc.
 
 ## Supported Windows Live OneCare Rewritten Versions 
 ✅ Vista: Supported, Use 0.1.3 or newer.  
-❌ XP: Unsupported, not implemented yet, planned.
+✅ XP (32-Bit): Supported, Use 0.1.4 or newer. 
