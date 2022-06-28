@@ -3,9 +3,11 @@ Below are the known versions of Windows Live OneCare:
 Versions with links attached (in blue or purple) are officially supported by OneCare Rewritten. Other versions not listed or linked in this document may not work correctly with OneCare Rewritten as they aren't officially supported. If you have the installation medium for these, consider uploading them to Archive.org or contacting me so support can be added.
 
 <h2>Disc Based Installers</h2>
-<p><a href="https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V2.5-RTM">Windows Live OneCare V2.5 (Latest) (RTM)]/a></p>
-* Windows Live OneCare V2.5 Beta
-* [Windows Live OneCare V2.0 (RTM)](https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V2.0-RTM)
-* Windows Live OneCare V2.0 Beta
-* [Windows Live OneCare V1.5 'Gold' (RTM)](https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V1.5-'GOLD'-RTM)
-* Windows Live OneCare for Server
+<ul>
+<li><a href="https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V2.5-RTM">Windows Live OneCare V2.5 (Latest) (RTM)</a></li>
+<li>Windows Live OneCare V2.5 Beta
+<li>[Windows Live OneCare V2.0 (RTM)](https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V2.0-RTM)
+<li>Windows Live OneCare V2.0 Beta
+<li>Windows Live OneCare V1.5 'Gold' (RTM)](https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V1.5-'GOLD'-RTM)
+<li>Windows Live OneCare for Server</li>
+</ul>
