@@ -6,8 +6,8 @@ Versions with links attached (in blue or purple) are officially supported by One
 <ul>
 <li><a href="https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V2.5-RTM">Windows Live OneCare V2.5 (Latest) (RTM)</a></li>
 <li>Windows Live OneCare V2.5 Beta</li>
-<li><a href="https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V2.0-RTM">Windows Live OneCare V2.0 (RTM) /></li>
+<li><a href="https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V2.0-RTM">Windows Live OneCare V2.0 (RTM)</a></li>
 <li>Windows Live OneCare V2.0 Beta</li>
-<li>Windows Live OneCare V1.5 'Gold' (RTM)](https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V1.5-'GOLD'-RTM)</li>
+<li><a href="https://github.com/cvxvi2/OneCareRewritten/wiki/OneCare-V1.5-'GOLD'-RTM">Windows Live OneCare V1.5 'Gold' (RTM)</a></li>
 <li>Windows Live OneCare for Server</li>
 </ul>
