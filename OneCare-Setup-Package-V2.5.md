@@ -3,8 +3,8 @@ File Name: SetupOneCare.exe<br>
 Description: OneCare Setup Package<br>
 Type: Executable (Self extracting executable)<br>
 Extraction Directory: %temp%\..\<br>
-Extraction Directory: C:\119557ea86da98e40e51<br>
-Payload: %temp%\..\OCSetup.exe<br>
+Extraction Directory: C:\<temporary directory><br>
+Payload: C:\<temporary directory>\OCSetup.exe<br>
 Version: 2.5.2900.28<br>
 Size: 1.43MB (1505704 Bytes)<br>
 
@@ -13,7 +13,7 @@ Size: 1.43MB (1505704 Bytes)<br>
 <p>Tamper Protection: YES<br>Type: Digital Signature<br>Signature Failure: Windows cannot verify the digital signature for this file. A recent hardware or software change might have installed a file that is incorrectly signed or damaged, or that might be a malicious software from an unknown source.</p>
 
 <h2>Self-Extracting Executable Information</h2>
-<p>Default Location: C:\119557ea86da98e40e51</p>
+<p>Default Location: C:\<temporary directory></p>
 <p>Extraction Contents:
 <br>
 [de-at]<br>
