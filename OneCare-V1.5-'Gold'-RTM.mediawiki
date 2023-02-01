@@ -10,6 +10,9 @@ Supported Windows Live OneCare Rewritten Versions: (as of)
  ✅  Vista: OneCare Rewritten V0.1.4
  ✅  XP: OneCare Rewritten V0.1.4
 
+##MD5
+* 8482155941E60804DF455BC4CAB9CFE3
+
 Key Files/Folder Structure
 * (DIR) ROOT
 ** (EXE) OCSetup.exe (Original Setup)
